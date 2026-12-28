@@ -1,58 +1,66 @@
-# 👋 Hi, I'm Omer Lev
 
-🎓 Third-year Software Engineering student  
-💡 Passionate about full-stack development with a special focus on **frontend technologies, UX/UI**
+# Omer Lev
 
-## 🧠 What I Know
+**Software Engineer at Philips | Final-semester B.Sc. Software Engineering Student**
 
-- **Languages & Technologies:**  
-  `JavaScript`, `Java`, `C`, `Python`, `HTML`, `CSS`, `MySQL`
+I'm passionate about software engineering, artificial intelligence, medicine and aviation, with a particular interest in building practical solutions to real-world problems.
 
-- **Core Skills & Concepts:**  
-  Object-Oriented Programming, responsive web & UI design, client-server architecture, version control (Git/GitHub), Agile (Scrum)  
-  UI/UX-focused frontend development (currently with JavaFX)
+My primary development stack is C#/.NET, Java and Python. I'm particularly interested in software architecture, AI-assisted software engineering, and the integration of AI into software systems.
 
-## 📚 What I’m Currently Learning
+## Selected Projects
 
-- **Web Stack & Frameworks:**  
-  `React`, `Preact`, `Node.js`, `Express`, `EJS`, `Next.js`, `Tailwind CSS`, `WebSockets`, `Peer-to-Peer`
+### Cryptopus - Reinforcement Learning-Based Algorithmic Trading Platform
 
-- **Machine Learning & AI:**  
-  Clustering, Classification (SVM, Random Forest), Neural Networks (CNN, RNN, LSTM), Reinforcement Learning
+*Software Engineering Capstone Project · Private Repository*
 
-- **Cloud Computing:**  
-  SaaS, IaaS, PaaS, system architecture, and industry cloud applications
+An end-to-end algorithmic trading platform that combines market data, trading strategies and reinforcement learning to support autonomous trading decisions.
 
-- **Intelligent Systems & Algorithms:**  
-  Heuristic search (A*, UCS), MDP, Constraint Satisfaction Problems, Bayesian inference
+- Cloud-ready Python microservices architecture, containerized with Docker.
+- Reinforcement learning training and backtesting pipeline using PyTorch, feature engineering and a custom trading environment.
+- Java desktop application for real-time monitoring, trading control and performance analysis.
+- AI-assisted pipeline for converting existing trading strategies into standardized Python modules with automated validation.
 
-## 🚀 Projects
+**Technologies:** Python, PyTorch, Java, Docker, Reinforcement Learning, Microservices
 
-![Project Screenshots](images/showcase.png)
+### [Secure Payment System Using Hybrid Cryptography](https://github.com/Omer-Matan-Projects/secure-payment-cryptosystem)
 
-### 📚 [BLib – Library Management System](https://github.com/Method-for-Software-System-Development/BLib4)
-> - Full-stack client-server Java application developed as part of a semester-long academic project in a six-person Agile Scrum team  
-> - Designed using UML (Use Case, Activity, Class, Sequence, and Package diagrams)  
-> - Built on a distributed architecture using OCSF over TCP/IP for communication  
-> - Includes system analysis, requirements definition, acceptance testing, and relational database design  
-> - JavaFX-based GUI with integrated APIs such as JavaMail and ScheduledExecutorService
+An academic implementation of a secure payment protocol based on hybrid cryptography.
 
-### 💻 [CustomLinuxShell](https://github.com/Omer-Matan-Projects/CustomLinuxShell)
-> - A modular Linux shell written in C, supporting standard system commands alongside custom subshells for math, logic, and string operations  
-> - Implements core system calls (`execv`, `fork`, `open`, `read`, `write`) for process and file management  
-> - Designed for UNIX environments with structured error handling and command history
+- Combines symmetric encryption, RSA-based key delivery and digital signatures.
+- Core cryptographic mechanisms implemented from scratch, without external cryptography libraries.
 
-### 🌍 [Planet Reviews](https://github.com/Omer-Matan-Projects/Planet-Reviews)
-> - An interactive web page for movie reviews, allowing users to rate films, write and read reviews, and view IMDb ratings  
-> - Includes multilingual support using Google Translate integration  
-> - Built with HTML, CSS, and vanilla JavaScript, with focus on intuitive UX and responsive design
+**Technologies:** Python, RSA, Digital Signatures
 
-## 👨‍🚀 About Me
-- 💡 Passionate about computers, programming, medicine, and aviation  
-- 🤝 Strong ability to learn quickly, lead teams, collaborate effectively, and perform under pressure
-- 🩺 Paramedic with real-world experience in emergency medicine  
-- ✈️ Licensed private pilot (PPL) with a passion for aviation systems  
+### [Pet Clinic - Full-Stack Veterinary Management Platform](https://github.com/Method-for-Software-System-Development/Advanced_Web)
 
-📬 **Get in touch:**  
-[📧 omerlev98@gmail.com](mailto:omerlev98@gmail.com)  
-[🔗 LinkedIn](https://www.linkedin.com/in/omer-lev-5b7708337)
+A full-stack web application for veterinary clinic management, featuring both client-facing and administrative workflows.
+
+- Responsive web interface and backend services.
+- Integrated AI-powered chatbot.
+- Database-backed application for managing clinic operations.
+
+**Technologies:** React, TypeScript, Node.js, Express, MongoDB
+
+### [BLib - Library Management System](https://github.com/Method-for-Software-System-Development/BLib4)
+
+A distributed client-server application developed as part of a six-person Agile Scrum team.
+
+- JavaFX desktop interface and client-server communication using OCSF over TCP/IP.
+- UML-based system design, requirements engineering and relational database design.
+- Integration with external APIs and scheduled background tasks.
+
+**Technologies:** Java, JavaFX
+
+## Technical Skills & Interests
+
+- **Core languages:** C#/.NET, Java, Python
+- **Additional languages:** C, JavaScript, TypeScript, SQL
+- **Software engineering:** Object-oriented design, software architecture, microservices, debugging, automated testing and code reviews
+- **AI & machine learning:** Reinforcement learning, neural networks, PyTorch and AI integration
+- **AI-assisted development:** Claude Code, Devin, GitHub Copilot and Codex
+- **Development tools:** Visual Studio, Git, GitHub, Azure DevOps and Docker
+- **Web development:** React, Node.js, Express and MongoDB
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/omer-lev-5b7708337) · [Email](mailto:omerlev98@gmail.com)
